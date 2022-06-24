@@ -7,3 +7,6 @@
 ***
 
 # 6 Diagramas de Casos de Uso
+
+***
+![uso](https://user-images.githubusercontent.com/90100898/175445578-4daddc2e-56f4-4c1a-ab50-a28ada239be8.PNG)
